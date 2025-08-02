@@ -1,0 +1,94 @@
+/* ====== Style.css ====== */
+/* Fullscreen Video Hero Page - Transparent */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: 'Segoe UI', sans-serif;
+  color: #fff;
+  background: transparent;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+/* Background Video */
+#bg-video {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  z-index: -1;
+  opacity: 1;
+  pointer-events: none;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  text-align: center;
+  padding: 2rem;
+  background-color: transparent;
+  z-index: 1;
+  position: relative;
+  box-shadow: none;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 1rem;
+  animation: fadeIn 1s ease-out;
+  text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.7);
+}
+
+.hero p {
+  font-size: 1.4rem;
+  max-width: 600px;
+  color: #cccccc;
+  margin-bottom: 2rem;
+  animation: fadeIn 1.5s ease-out;
+  text-shadow: 1px 1px 8px rgba(0, 0, 0, 0.7);
+}
+
+.hero button {
+  background-color: #00ffe1;
+  color: #000;
+  padding: 0.8rem 1.6rem;
+  border: none;
+  border-radius: 5px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  animation: fadeIn 2s ease-out;
+}
+
+.hero button:hover {
+  background-color: #00d4b8;
+  transform: scale(1.05);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
